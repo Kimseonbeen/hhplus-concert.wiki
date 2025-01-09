@@ -8,25 +8,31 @@
 
 
 ## 대기열 토큰 발급
-![1  대기열 토큰 발급](https://github.com/user-attachments/assets/c9880123-d52b-455d-bbbe-51963d188d41)
+![1  대기열 토큰 발급](https://github.com/user-attachments/assets/60ff6921-adec-4df4-89e8-44cd9fcf9846)
+
 
 ## 대기열 토큰 조회
-![2  대기열 토큰 조회](https://github.com/user-attachments/assets/07f1a2a6-6694-4982-8bf3-374ede26056d)
+![2 대기열 토큰 조회](https://github.com/user-attachments/assets/506dd041-e053-4800-b12d-54e44ff6cb6b)
+
 
 ## 예약 가능 날짜 조회
-![3  예약 가능 날짜 조회](https://github.com/user-attachments/assets/9f2d4c03-7c02-48b7-a2ad-7166ccabee68)
+![3  예약 가능 좌석 조회](https://github.com/user-attachments/assets/23c78fc5-7b8f-4e35-b8e8-b75b0a2ccd55)
 
 ## 예약 가능 좌석 조회
-![4  예약 가능 좌석 조회](https://github.com/user-attachments/assets/5aee06ce-1371-4bb2-8b7a-c96437d3aef2)
+![4  예약 가능 좌석 조회](https://github.com/user-attachments/assets/02a13aba-dd1e-48c1-bc3d-e46f11d24fc6)
+
 
 ## 콘서트 좌석 예약
-![5  콘서트 좌석 예약](https://github.com/user-attachments/assets/b2ed2dd2-b376-44bd-9740-1b9a7b4235fe)
+![5 콘서트 좌석 예약](https://github.com/user-attachments/assets/bdd6bb0e-64ba-4aa9-b4cd-48f7339e7efc)
+
 
 ## 콘서트 좌석 결제
-![6  콘서트 좌석 결제](https://github.com/user-attachments/assets/4ccea4e3-20fa-45c8-b005-4ff3bed67afc)
+![6  콘서트 좌석 결제](https://github.com/user-attachments/assets/6750c529-bf6d-439c-87f8-5340b1077dab)
+
 
 ## 잔액조회
-![7  잔액조회](https://github.com/user-attachments/assets/e2946885-f3a5-437a-95a1-d5495222ce70)
+![7  잔액조회](https://github.com/user-attachments/assets/1ee8e5f9-a58b-434a-9ad5-dfb68a32e34f)
 
 ## 잔액충전
-![8  잔액충전](https://github.com/user-attachments/assets/55452ba1-10c5-4211-87dd-f54546d24f9d)
+![8  잔액충전](https://github.com/user-attachments/assets/7b3ff563-fb3e-42e5-91cc-893a4c4d68e7)
+
