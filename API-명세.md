@@ -2,6 +2,8 @@
  **http://localhost:8080/swagger-ui/index.html**
 
 
+## 전체 API
+![전체 API](https://github.com/user-attachments/assets/c35ee18a-da71-4217-8246-133b409fbd4b)
 
 
 
