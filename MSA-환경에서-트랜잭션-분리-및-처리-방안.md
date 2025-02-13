@@ -113,7 +113,7 @@ void 토큰만료(PaymentCreatedEvent event) {  // 결제완료 이벤트 수신
 // 결제서비스
 @Transactional
 void 결제() {
-  결제생성();  // 상태: PENDING
+  결제생성();
   이벤트발행(new PaymentCreatedEvent());
 }
 
@@ -121,7 +121,7 @@ void 결제() {
 @TransactionalEventListener
 void 잔액감소(PaymentCreatedEvent event) {
   try {
-    잔액감소();  // 100,000 -> 20,000
+    잔액감소();
     이벤트발행(new BalanceDecreasedEvent());
   } catch(Exception e) {
     이벤트발행(new PaymentCompensationEvent());
@@ -179,7 +179,7 @@ void 결제취소(PaymentCompensationEvent event) {
 // 결제서비스
 @Transactional
 void 결제() {
-    결제생성();  // 상태: PENDING
+    결제생성();
     이벤트발행(PaymentCreatedEvent);
 }
 
@@ -187,7 +187,7 @@ void 결제() {
 @TransactionalEventListener
 void 잔액감소(PaymentCreatedEvent event) {  // 결제 이벤트 수신
     try {
-        잔액감소();  // 100,000 -> 20,000
+        잔액감소();
         이벤트발행(BalanceDecreasedEvent);  // 잔액감소 완료 이벤트 발행
     } catch(Exception e) {
         이벤트발행(PaymentCompensationEvent);
