@@ -123,7 +123,6 @@ void 결제() {
 void 잔액감소(PaymentCreatedEvent event) {
   try {
     잔액감소();
-    이벤트발행(new BalanceDecreasedEvent());
   } catch(Exception e) {
     이벤트발행(new PaymentCompensationEvent());
   }
@@ -131,10 +130,9 @@ void 잔액감소(PaymentCreatedEvent event) {
 
 // 예약서비스
 @TransactionalEventListener
-void 예약완료(BalanceDecreasedEvent event) {
+void 예약완료(PaymentCreatedEvent event) {
   try {
     예약완료();
-    이벤트발행(new ReservationCompletedEvent());
   } catch(Exception e) {
     이벤트발행(new BalanceCompensationEvent());
     이벤트발행(new PaymentCompensationEvent());
