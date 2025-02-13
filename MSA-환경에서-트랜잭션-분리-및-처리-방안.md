@@ -327,3 +327,8 @@ Saga 패턴은 여러 개의 서비스가 하나의 워크플로우를 만드는
   - 비동기 메시징 큐(Kafka, RabbitMQ)를 활용한 성능 개선   
   - Eventual Consistency를 고려한 설계로 전환  
   - Saga 패턴의 다양한 구현 방식(Choreography) 검토 등을 고려가 있습니다.
+
+
+### 8. 참고 문서
+- [[Saga 패턴] 마이크로서비스에서 Saga 패턴이란?](https://joobly.tistory.com/69)
+- [MSA 아키텍처!](https://kouzie.github.io/%EA%B8%B0%ED%83%80/MSA-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/#%ED%8E%98%EC%96%B4%EB%A6%AC-%ED%85%8C%EC%9D%BC-%EC%82%AC%EA%B0%80)
